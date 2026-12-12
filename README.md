@@ -11,7 +11,7 @@
 [![Docker](https://img.shields.io/badge/Docker-Containerized-2496ED?style=for-the-badge&logo=docker&logoColor=white)](https://www.docker.com/)
 [![Keras](https://img.shields.io/badge/Keras-ANN-D00000?style=for-the-badge&logo=keras&logoColor=white)](https://keras.io/)
 [![scikit-learn](https://img.shields.io/badge/scikit--learn-Preprocessing-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)](https://scikit-learn.org/)
-[![CI](https://github.com/kartik-lokare/REPO_NAME/actions/workflows/ci.yml/badge.svg)](https://github.com/kartik-lokare/REPO_NAME/actions)
+[![CI](https://github.com/kartik-lokare/Customer_Churn_Prediction_AI_Application/actions/workflows/ci.yml/badge.svg)](https://github.com/kartik-lokare/Customer_Churn_Prediction_AI_Application/actions)
 
 **[🚀 Try the Live App]([https://customer-churn-prediction-ai-application.onrender.com])**
 
@@ -338,7 +338,7 @@ The project is deployed as **two separate Docker web services** on [Render](http
 
 Every `git push` to the main branch triggers an automatic rebuild and redeploy.
 
-🔗 **Live app:** ([https://customer-churn-prediction-ai-application.onrender.com])
+🔗 **Live app:** https://customer-churn-prediction-ai-application.onrender.com
 
 ---
 
