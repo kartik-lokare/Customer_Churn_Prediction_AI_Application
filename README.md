@@ -13,7 +13,7 @@
 [![scikit-learn](https://img.shields.io/badge/scikit--learn-Preprocessing-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)](https://scikit-learn.org/)
 [![CI](https://github.com/kartik-lokare/REPO_NAME/actions/workflows/ci.yml/badge.svg)](https://github.com/kartik-lokare/REPO_NAME/actions)
 
-**[🚀 Try the Live App](https://YOUR-FRONTEND-NAME.onrender.com)**
+**[🚀 Try the Live App]([https://YOUR-FRONTEND-NAME.onrender.com](https://customer-churn-prediction-ai-application.onrender.com))**
 
 </div>
 
