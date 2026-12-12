@@ -13,7 +13,7 @@
 [![scikit-learn](https://img.shields.io/badge/scikit--learn-Preprocessing-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)](https://scikit-learn.org/)
 [![CI](https://github.com/kartik-lokare/Customer_Churn_Prediction_AI_Application/actions/workflows/ci.yml/badge.svg)](https://github.com/kartik-lokare/Customer_Churn_Prediction_AI_Application/actions)
 
-**[🚀 Try the Live App]([https://customer-churn-prediction-ai-application.onrender.com])**
+**[🚀 Try the Live App](https://customer-churn-prediction-ai-application.onrender.com)**
 
 </div>
 
@@ -338,7 +338,7 @@ The project is deployed as **two separate Docker web services** on [Render](http
 
 Every `git push` to the main branch triggers an automatic rebuild and redeploy.
 
-🔗 **Live app:** https://customer-churn-prediction-ai-application.onrender.com
+🔗 **Live app:** (https://customer-churn-prediction-ai-application.onrender.com)
 
 ---
 
