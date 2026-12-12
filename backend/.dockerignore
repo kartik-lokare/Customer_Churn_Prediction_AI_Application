@@ -1,0 +1,12 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.git/
+.gitignore
+.env
+Dockerfile
+.dockerignore
+main_keras.py
+test_api.py

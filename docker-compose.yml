@@ -1,0 +1,19 @@
+services:
+  backend:
+    build: ./backend
+    container_name: churn-backend
+    ports:
+      - "8000:8000"
+    restart: unless-stopped
+
+  frontend:
+    build: ./frontend
+    container_name: churn-frontend
+    ports:
+      - "8501:8501"
+    environment:
+      API_URL: http://backend:8000   # service name = hostname inside the compose network
+    depends_on:
+      backend:
+        condition: service_healthy   # waits for the backend's HEALTHCHECK to pass
+    restart: unless-stopped
