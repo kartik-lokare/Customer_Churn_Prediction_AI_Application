@@ -1,6 +1,6 @@
 <div align="center">
 
-# 📉 Customer Churn Prediction
+# 📉 Customer Churn Prediction AI Application
 
 ### End-to-end Deep Learning project — from data cleaning to a containerized, cloud-deployed web app
 
