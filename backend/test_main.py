@@ -1,4 +1,3 @@
-"""Smoke tests for the churn API. Run with:  cd backend && pytest -q"""
 import pytest
 from fastapi.testclient import TestClient
 
@@ -17,7 +16,7 @@ LOW_RISK = {
 
 @pytest.fixture(scope="module")
 def client():
-    with TestClient(app) as c:  # runs startup -> loads model, scaler, columns
+    with TestClient(app) as c:
         yield c
 
 
@@ -36,7 +35,7 @@ def test_predict_with_only_required_fields(client):
     assert body["risk_level"] in ("Low", "Medium", "High")
     # defaults were applied
     assert body["inputs_used"]["Contract"] == "Month-to-month"
-    assert body["inputs_used"]["TotalCharges"] == 170.0  # tenure x monthly
+    assert body["inputs_used"]["TotalCharges"] == 170.0
 
 
 def test_loyal_customer_is_lower_risk_than_new_customer(client):
