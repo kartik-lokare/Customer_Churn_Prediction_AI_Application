@@ -16,7 +16,6 @@ COLUMNS_PATH = "feature_columns.json"
 NUMERIC = ["tenure", "MonthlyCharges", "TotalCharges"]
 THRESHOLD = 0.5
 
-# Defaults for the optional inputs (the most common value in the dataset)
 DEFAULT_CONTRACT = "Month-to-month"
 DEFAULT_INTERNET = "Fiber optic"
 DEFAULT_PAYMENT = "Electronic check"
@@ -41,21 +40,15 @@ app.add_middleware(
 
 
 class CustomerInput(BaseModel):
-    # compulsory
     tenure: int = Field(..., ge=0, le=120, description="Months with the company (required)")
     MonthlyCharges: float = Field(..., ge=0, description="Monthly bill amount (required)")
-    # optional, with defaults
     TotalCharges: Optional[float] = Field(
         None, ge=0, description="Total billed so far. Default: tenure x MonthlyCharges"
     )
     Contract: Literal["Month-to-month", "One year", "Two year"] = DEFAULT_CONTRACT
     InternetService: Literal["DSL", "Fiber optic", "No"] = DEFAULT_INTERNET
-    PaymentMethod: Literal[
-        "Electronic check",
-        "Mailed check",
-        "Bank transfer (automatic)",
-        "Credit card (automatic)",
-    ] = DEFAULT_PAYMENT
+    PaymentMethod: Literal["Electronic check","Mailed check",
+        "Bank transfer (automatic)","Credit card (automatic)",] = DEFAULT_PAYMENT
 
 
 class PredictionOutput(BaseModel):
@@ -75,7 +68,6 @@ def preprocess(data: CustomerInput):
     row["MonthlyCharges"] = float(data.MonthlyCharges)
     row["TotalCharges"] = float(total)
 
-    # the first category of each feature was dropped in training -> all zeros
     for col in (
         f"Contract_{data.Contract}",
         f"InternetService_{data.InternetService}",
