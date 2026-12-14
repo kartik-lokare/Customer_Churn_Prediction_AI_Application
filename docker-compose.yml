@@ -12,8 +12,8 @@ services:
     ports:
       - "8501:8501"
     environment:
-      API_URL: http://backend:8000   # service name = hostname inside the compose network
+      API_URL: http://backend:8000
     depends_on:
       backend:
-        condition: service_healthy   # waits for the backend's HEALTHCHECK to pass
+        condition: service_healthy
     restart: unless-stopped
