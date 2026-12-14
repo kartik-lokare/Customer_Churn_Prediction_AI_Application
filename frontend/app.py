@@ -5,7 +5,6 @@ import streamlit as st
 
 API_URL = os.getenv("API_URL", "http://127.0.0.1:8000")
 
-# Defaults (must match the defaults in main.py)
 DEFAULT_CONTRACT = "Month-to-month"
 DEFAULT_INTERNET = "Fiber optic"
 DEFAULT_PAYMENT = "Electronic check"
@@ -45,9 +44,8 @@ if submitted:
         "InternetService": internet,
         "PaymentMethod": payment,
     }
-    if total is not None:  # left empty -> the API calculates it
+    if total is not None:
         payload["TotalCharges"] = float(total)
-
     try:
         resp = requests.post(f"{API_URL}/predict", json=payload, timeout=15)
         resp.raise_for_status()
